@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Condiciones generales de los préstamos de BG Financing Group en Costa Rica.">
+    <title>Condiciones Generales - BG Financing Group Costa Rica</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            background-color: #F3F4F6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #1e293b;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #005566;
+            margin-bottom: 1rem;
+        }
+        p {
+            font-size: 1rem;
+            color: #4b5563;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        .morph-button {
+            background: linear-gradient(45deg, #005566, #C8102E);
+            color: #ffffff;
+            font-weight: 700;
+            padding: 16px 32px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            transform: translateY(0);
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+        .morph-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0, 85, 102, 0.4);
+            background: linear-gradient(45deg, #C8102E, #005566);
+        }
+        .morph-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.5s;
+        }
+        .morph-button:hover::before {
+            left: 100%;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 15px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white bg-opacity-90 shadow-lg border-b border-gray-200">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <span class="bg-gradient-to-r from-blue-800 to-red-600 text-white font-extrabold text-xl md:text-2xl px-4 py-2 rounded-lg shadow-lg tracking-wide select-none" style="letter-spacing:0.05em;">BG Financing Group</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conditions Section -->
+    <section class="pt-32 pb-20">
+        <div class="container">
+            <h1>Condiciones Generales</h1>
+            <h2>1. Elegibilidad</h2>
+            <p>Para solicitar un préstamo con BG Financing Group, debe cumplir con los siguientes requisitos:</p>
+            <ul class="list-disc pl-6 mb-4 text-gray-600">
+                <li>Ser mayor de 18 años y residente legal en Costa Rica.</li>
+                <li>Presentar una cédula de identidad o residencia válida.</li>
+                <li>Tener ingresos estables demostrables (asalariado, independiente o pensionado).</li>
+                <li>No estar registrado en listas de morosidad crediticia (como SUGEF o similares).</li>
+            </ul>
+
+            <h2>2. Términos del Préstamo</h2>
+            <p>Los préstamos ofrecidos por BG Financing Group están sujetos a las siguientes condiciones:</p>
+            <ul class="list-disc pl-6 mb-4 text-gray-600">
+                <li>Monto mínimo: ₡100,000; monto máximo: ₡50,000,000.</li>
+                <li>Plazo de pago: de 1 a 72 meses, según lo acordado.</li>
+                <li>Tasa de interés: Tasa fija anual del 7.5% (sujeta a evaluación crediticia).</li>
+                <li>Pagos mensuales calculados según la tabla de amortización proporcionada al momento de la solicitud.</li>
+            </ul>
+
+            <h2>3. Proceso de Solicitud</h2>
+            <p>El proceso de solicitud es completamente en línea y consta de los siguientes pasos:</p>
+            <ul class="list-disc pl-6 mb-4 text-gray-600">
+                <li>Completar el formulario de solicitud con información veraz.</li>
+                <li>Confirmar los detalles en el resumen proporcionado.</li>
+                <li>Recibir una oferta personalizada tras la evaluación.</li>
+                <li>Aceptar la oferta para proceder con el desembolso, sujeto a verificación final.</li>
+            </ul>
+
+            <h2>4. Responsabilidades del Solicitante</h2>
+            <p>Al aceptar un préstamo, el solicitante se compromete a:</p>
+            <ul class="list-disc pl-6 mb-4 text-gray-600">
+                <li>Realizar los pagos mensuales en las fechas acordadas.</li>
+                <li>Notificar cualquier cambio en su información de contacto o situación financiera.</li>
+                <li>Cumplir con las leyes aplicables en Costa Rica, incluyendo las regulaciones de la SUGEF.</li>
+            </ul>
+
+            <h2>5. Protección de Datos</h2>
+            <p>Sus datos personales están protegidos bajo la Ley de Protección de Datos Personales de Costa Rica (Ley 8968). BG Financing Group se compromete a:</p>
+            <ul class="list-disc pl-6 mb-4 text-gray-600">
+                <li>Utilizar sus datos únicamente para procesar su solicitud de préstamo.</li>
+                <li>No compartir su información con terceros sin su consentimiento, salvo lo requerido por ley.</li>
+                <li>Mantener medidas de seguridad para proteger su información personal.</li>
+            </ul>
+
+            <h2>6. Cancelación y Reembolsos</h2>
+            <p>El solicitante puede cancelar la solicitud antes del desembolso sin costo alguno. Una vez desembolsado el préstamo, se aplicarán las condiciones de pago anticipado según el contrato firmado.</p>
+
+            <h2>7. Contacto</h2>
+            <p>Para cualquier consulta o aclaración, puede contactarnos:</p>
+            <ul class="list-disc pl-6 mb-4 text-gray-600">
+                <li>Email: <a href="mailto:worldcreditelite@gmail.com" class="text-blue-700 hover:underline">worldcreditelite@gmail.com</a></li>
+                <li>Horario: Lunes a viernes, 8:00 AM - 5:00 PM.</li>
+            </ul>
+
+            <div class="text-center">
+                <a href="index.html" class="morph-button">Volver al Inicio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-200 py-10">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-8">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-2xl font-bold text-blue-400">BG Financing Group</span>
+                    <p class="mt-2 text-gray-400 text-sm">El fintech para préstamos rápidos y seguros en Costa Rica.</p>
+                </div>
+                <div class="text-gray-400 text-sm">
+                    <p>Email: <a href="mailto:worldcreditelite@gmail.com" class="text-gray-200 hover:text-blue-400">worldcreditelite@gmail.com</a></p>
+                    <p class="mt-1">© 2025 BG Financing Group. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
